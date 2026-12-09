@@ -105,8 +105,8 @@ void jar_calc(double X[NDIM], double Kcon[NDIM],
 	  } else if (0.2 < Thetae && Thetae <= 3.0) {
 	    // Mid temperature: use real bessel functions (TODO fit?)
 	    *rV = 2.0 * M_PI * nu / CL * wp2 * omega0 / pow(2. * M_PI * nu, 3) *
-	      (besselk_asym(0, Thetaer) - Je(Xe)) / besselk_asym(2, Thetaer) * cos(theta);
-	    //(gsl_sf_bessel_Kn(0, Thetaer) - Je(Xe)) / gsl_sf_bessel_Kn(2, Thetaer) * cos(theta);
+	    //  (besselk_asym(0, Thetaer) - Je(Xe)) / besselk_asym(2, Thetaer) * cos(theta);
+	      (gsl_sf_bessel_Kn(0, Thetaer) - Je(Xe)) / gsl_sf_bessel_Kn(2, Thetaer) * cos(theta);
 	  } else if (Thetae <= 0.2) {
 	    // Use the constant low-temperature limit
 	    *rV = 2.0 * M_PI * nu / CL * wp2 * omega0 / pow(2. * M_PI * nu, 3) * cos(theta);
@@ -142,8 +142,8 @@ void jar_calc(double X[NDIM], double Kcon[NDIM],
 	} else if (0.2 < Thetae && Thetae <= 3.0) {
 	  // Mid temperature: use real bessel functions (TODO fit?)
 	  *rV = 2.0 * M_PI * nu / CL * wp2 * omega0 / pow(2. * M_PI * nu, 3) *
-	    (besselk_asym(0, Thetaer) - Je(Xe)) / besselk_asym(2, Thetaer) * cos(theta);
-	  //	  (gsl_sf_bessel_Kn(0, Thetaer) - Je(Xe)) / gsl_sf_bessel_Kn(2, Thetaer) * cos(theta);
+	  //  (besselk_asym(0, Thetaer) - Je(Xe)) / besselk_asym(2, Thetaer) * cos(theta);
+	    (gsl_sf_bessel_Kn(0, Thetaer) - Je(Xe)) / gsl_sf_bessel_Kn(2, Thetaer) * cos(theta);
 	} else if (Thetae <= 0.2) {
 	  // Use the constant low-temperature limit
 	  *rV = 2.0 * M_PI * nu / CL * wp2 * omega0 / pow(2. * M_PI * nu, 3) * cos(theta);
