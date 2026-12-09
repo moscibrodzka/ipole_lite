@@ -7,7 +7,7 @@
 CC = gcc -DH5_USE_16_API
 CFLAGS =  -I/usr/include/gsl/ -I/usr/include/hdf5/serial/ -std=gnu99 -O3 -march=native -mtune=native -flto -fopenmp -funroll-loops -g
 LDFLAGS = -L/usr/lib/x86_64-linux-gnu -lm -lpthread -lz -ldl \
-	  -L/usr/lib/x86_64-linux-gnu/hdf5/serial -lhdf5 -lhdf5_hl -lmpi -lgsl -lgslcblas
+	  -L/usr/lib/x86_64-linux-gnu/hdf5/serial -lhdf5 -lhdf5_hl -lgsl -lgslcblas
 
 ## choose model
 MODEL=iharm3d
