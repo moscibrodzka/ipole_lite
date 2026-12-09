@@ -1,4 +1,4 @@
-// or which source SGRA,M87,DABHB, if NT model these all 0
+// or which source SGRA,M87,DABHB
 #define SOURCE_SGRA 1
 #define SOURCE_M87  0
 #define SOURCE_DABHB 0
