@@ -1,7 +1,7 @@
 # hpc 
 #CC = gcc -DH5_USE_16_API
 #CFLAGS =  -I$(CPATH) -std=gnu99 -O3 -march=native -mtune=native -flto -fopenmp -funroll-loops -g
-#LDFLAGS = -L$(LD_LIBRARY_PATH) -lm -lpthread -lz -ldl -lgsl -lgslcblas -lhdf5 -lhdf5_hl -lmpi
+#LDFLAGS = -L$(LD_LIBRARY_PATH) -lm -lpthread -lz -ldl -lgsl -lgslcblas -lhdf5 -lhdf5_hl
 
 # pc
 CC = gcc -DH5_USE_16_API
